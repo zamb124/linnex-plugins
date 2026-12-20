@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "name": "io.linnex/linnex",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linnex.io/flows/api/v1/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/zamb124/linnex-plugins"
+  },
+  "title": "Linnex",
+  "version": "1.0.1",
+  "websiteUrl": "https://linnex.io"
+}

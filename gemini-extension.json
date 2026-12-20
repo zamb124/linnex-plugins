@@ -1,0 +1,11 @@
+{
+  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out. https://linnex.io",
+  "mcpServers": {
+    "linnex": {
+      "type": "http",
+      "url": "https://linnex.io/flows/api/v1/mcp"
+    }
+  },
+  "name": "linnex",
+  "version": "1.0.1"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Linnex",
+    "url": "https://linnex.io"
+  },
+  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Read this Wiki page and the Sync thread. Draft a reply with a link to the decision."
+        ],
+        "developerName": "Linnex",
+        "displayName": "Linnex",
+        "logo": "./assets/icon.png",
+        "longDescription": "A teammate asks why the release date moved. Give your agent the Wiki page and the Sync thread. It can check what the team agreed, draft a reply and show you the exact message for approval in Linnex. You choose what the agent can read.",
+        "privacyPolicyURL": "https://linnex.io/policy",
+        "shortDescription": "Turn a Wiki decision into a Sync reply",
+        "supportURL": "https://linnex.io/support",
+        "termsOfServiceURL": "https://linnex.io/terms",
+        "websiteURL": "https://linnex.io"
+      }
+    }
+  },
+  "homepage": "https://linnex.io",
+  "keywords": [
+    "wiki",
+    "team-chat",
+    "workflow",
+    "linnex",
+    "mcp"
+  ],
+  "license": "Elastic-2.0",
+  "name": "linnex",
+  "repository": "https://github.com/zamb124/linnex-plugins",
+  "version": "1.0.2"
+}

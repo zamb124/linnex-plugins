@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Linnex"
+  },
+  "name": "linnex-plugins",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "linnex",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/portable",
+        "source": "local"
+      }
+    }
+  ]
+}

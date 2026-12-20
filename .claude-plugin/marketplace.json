@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out."
+  },
+  "name": "linnex-plugins",
+  "owner": {
+    "name": "Linnex"
+  },
+  "plugins": [
+    {
+      "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+      "name": "linnex",
+      "source": "./plugins/claude"
+    }
+  ]
+}

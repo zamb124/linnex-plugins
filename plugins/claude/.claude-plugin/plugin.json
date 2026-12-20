@@ -1,0 +1,20 @@
+{
+  "author": {
+    "name": "Linnex",
+    "url": "https://linnex.io"
+  },
+  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "homepage": "https://linnex.io",
+  "keywords": [
+    "wiki",
+    "team-chat",
+    "workflow",
+    "linnex",
+    "mcp"
+  ],
+  "license": "Elastic-2.0",
+  "name": "linnex",
+  "privacyPolicyUrl": "https://linnex.io/policy",
+  "repository": "https://github.com/zamb124/linnex-plugins",
+  "version": "1.0.3"
+}

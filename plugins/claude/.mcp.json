@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linnex": {
+      "type": "http",
+      "url": "https://linnex.io/flows/api/v1/mcp"
+    }
+  }
+}
