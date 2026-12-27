@@ -4,7 +4,7 @@
     "name": "Linnex",
     "url": "https://linnex.io"
   },
-  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -16,9 +16,9 @@
         "developerName": "Linnex",
         "displayName": "Linnex",
         "logo": "./assets/icon.png",
-        "longDescription": "A teammate asks why the release date moved. Give your agent the Wiki page and the Sync thread. It can check what the team agreed, draft a reply and show you the exact message for approval in Linnex. You choose what the agent can read.",
+        "longDescription": "Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply for your team. Choose a collection, memory bank or Wiki page. Review changes in Linnex before they take effect.",
         "privacyPolicyURL": "https://linnex.io/policy",
-        "shortDescription": "Turn a Wiki decision into a Sync reply",
+        "shortDescription": "Search documents and recall project decisions",
         "supportURL": "https://linnex.io/support",
         "termsOfServiceURL": "https://linnex.io/terms",
         "websiteURL": "https://linnex.io"
@@ -27,6 +27,9 @@
   },
   "homepage": "https://linnex.io",
   "keywords": [
+    "rag",
+    "memory",
+    "documents",
     "wiki",
     "team-chat",
     "workflow",
@@ -36,5 +39,5 @@
   "license": "Elastic-2.0",
   "name": "linnex",
   "repository": "https://github.com/zamb124/linnex-plugins",
-  "version": "1.0.2"
+  "version": "1.0.3"
 }

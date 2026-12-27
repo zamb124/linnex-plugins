@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
   "name": "io.linnex/linnex",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://linnex.io/flows/api/v1/mcp"
+      "url": "https://linnex.io/mcp"
     }
   ],
   "repository": {
@@ -13,6 +13,6 @@
     "url": "https://github.com/zamb124/linnex-plugins"
   },
   "title": "Linnex",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://linnex.io"
 }

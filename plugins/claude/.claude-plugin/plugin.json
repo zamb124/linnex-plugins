@@ -3,9 +3,12 @@
     "name": "Linnex",
     "url": "https://linnex.io"
   },
-  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out.",
+  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
   "homepage": "https://linnex.io",
   "keywords": [
+    "rag",
+    "memory",
+    "documents",
     "wiki",
     "team-chat",
     "workflow",
@@ -16,5 +19,5 @@
   "name": "linnex",
   "privacyPolicyUrl": "https://linnex.io/policy",
   "repository": "https://github.com/zamb124/linnex-plugins",
-  "version": "1.0.3"
+  "version": "1.0.4"
 }

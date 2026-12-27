@@ -1,11 +1,11 @@
 {
-  "description": "Read a Linnex Wiki page and draft a reply in Sync. Review the message before it goes out. https://linnex.io",
+  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync. https://linnex.io",
   "mcpServers": {
     "linnex": {
       "type": "http",
-      "url": "https://linnex.io/flows/api/v1/mcp"
+      "url": "https://linnex.io/mcp"
     }
   },
   "name": "linnex",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
