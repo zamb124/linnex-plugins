@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync."
+    "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex."
   },
   "name": "linnex-plugins",
   "owner": {
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
+      "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex.",
       "name": "linnex",
       "source": "./plugins/portable"
     }

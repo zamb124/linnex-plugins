@@ -1,18 +1,24 @@
 # [Linnex](https://linnex.io) MCP · Memory, RAG, Wiki, Sync & Flows
 
-Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply for your team. Choose a collection, memory bank or Wiki page. Review changes in Linnex before they take effect.
+Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply in Sync. Check Wiki, tasks and meetings, compare a store listing with warehouse stock or estimate a pickup route. Choose exactly what the agent can read. Review changes in Linnex before they take effect.
 
 > Read this Wiki page and the Sync thread. Draft a reply with a link to the decision.
 
 ## Agent skills
 
-- [Project handoff](plugins/portable/skills/linnex-project-handoff/SKILL.md) — recall a decision in a new chat.
-- [Contract evidence](plugins/portable/skills/linnex-contract-evidence/SKILL.md) — quote a document and compare it with project memory.
-- [Decision reply](plugins/portable/skills/linnex-decision-reply/SKILL.md) — check a Wiki page against a Sync discussion.
-- [Catalog evidence](plugins/portable/skills/linnex-catalog-evidence/SKILL.md) — check indexing and cite an exact file version.
-- [Task brief](plugins/portable/skills/linnex-task-brief/SKILL.md) — plan assigned tasks around Sync meetings.
-- [Task context](plugins/portable/skills/linnex-task-context/SKILL.md) — reconcile a task with project memory.
-- [Meeting brief](plugins/portable/skills/linnex-meeting-brief/SKILL.md) — compare times in a mail thread with visible Sync meetings.
+- [Assistant inspect](plugins/portable/skills/linnex-assistant-inspect/SKILL.md) — Проверить версию ассистента Flows. Use to identify a visible company assistant and inspect its revision before a trial.
+- [Catalog evidence](plugins/portable/skills/linnex-catalog-evidence/SKILL.md) — Найти цитату в каталоге документов. Use to check indexing and cite a passage from a specific file version in a Documents catalog.
+- [Contract evidence](plugins/portable/skills/linnex-contract-evidence/SKILL.md) — Найти пункт договора с цитатой. Use to answer from a permitted document collection with Linnex RAG and optionally compare the evidence to project memory.
+- [Decision reply](plugins/portable/skills/linnex-decision-reply/SKILL.md) — Подготовить ответ по решению в Wiki и обсуждению Sync. Use to verify a team decision against the source before drafting a reply.
+- [Knowledge check](plugins/portable/skills/linnex-knowledge-check/SKILL.md) — Проверить объект по памяти проекта. Use to disambiguate a named entity and verify what project memory records about it.
+- [Meeting brief](plugins/portable/skills/linnex-meeting-brief/SKILL.md) — Сверить время из переписки с календарём Sync. Use to compare meeting times suggested in a specific mail thread with visible scheduled Sync meetings.
+- [Memory sources](plugins/portable/skills/linnex-memory-sources/SKILL.md) — Найти решение в опубликованной памяти. Use to locate a decision in a permitted, versioned memory publication.
+- [Pickup route](plugins/portable/skills/linnex-pickup-route/SKILL.md) — Проверить самовывоз и оценить дорогу. Use to check pickup settings and estimate a route between confirmed addresses.
+- [Project handoff](plugins/portable/skills/linnex-project-handoff/SKILL.md) — Восстановить решения проекта в новом чате. Use when handing off a project or recalling the latest agreement from a Linnex Memory bank.
+- [Store availability](plugins/portable/skills/linnex-store-availability/SKILL.md) — Сверить предложение витрины с остатком. Use to check a store listing against available warehouse inventory for the same product.
+- [Task brief](plugins/portable/skills/linnex-task-brief/SKILL.md) — Сопоставить свои задачи и встречи. Use to plan assigned tasks around scheduled Sync meetings within a given time window.
+- [Task context](plugins/portable/skills/linnex-task-context/SKILL.md) — Сверить задачу с решениями в памяти проекта. Use to compare an assigned task with decisions recorded in one authorized project memory bank.
+- [Wiki reference](plugins/portable/skills/linnex-wiki-reference/SKILL.md) — Найти первоисточник в Wiki. Use to locate and quote a company Wiki page with a reference.
 
 [Connection guide](https://linnex.io/documentation/en/mcp/) · [Подключение и примеры](https://linnex.io/documentation/mcp/)
 

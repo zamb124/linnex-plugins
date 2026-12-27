@@ -3,7 +3,7 @@
     "name": "Linnex",
     "url": "https://linnex.io"
   },
-  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
+  "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex.",
   "homepage": "https://linnex.io",
   "keywords": [
     "rag",
@@ -19,5 +19,5 @@
   "name": "linnex",
   "privacyPolicyUrl": "https://linnex.io/policy",
   "repository": "https://github.com/zamb124/linnex-plugins",
-  "version": "1.0.4"
+  "version": "1.0.5"
 }

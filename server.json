@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
+  "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex.",
   "name": "io.linnex/linnex",
   "remotes": [
     {
@@ -13,6 +13,6 @@
     "url": "https://github.com/zamb124/linnex-plugins"
   },
   "title": "Linnex",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://linnex.io"
 }

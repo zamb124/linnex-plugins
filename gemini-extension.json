@@ -1,5 +1,5 @@
 {
-  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync. https://linnex.io",
+  "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex. https://linnex.io",
   "mcpServers": {
     "linnex": {
       "type": "http",
@@ -7,5 +7,5 @@
     }
   },
   "name": "linnex",
-  "version": "1.0.2"
+  "version": "1.0.3"
 }

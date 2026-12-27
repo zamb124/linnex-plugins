@@ -4,7 +4,7 @@
     "name": "Linnex",
     "url": "https://linnex.io"
   },
-  "description": "Search documents with RAG, recall project memory and review replies in Linnex Wiki and Sync.",
+  "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -16,7 +16,7 @@
         "developerName": "Linnex",
         "displayName": "Linnex",
         "logo": "./assets/icon.png",
-        "longDescription": "Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply for your team. Choose a collection, memory bank or Wiki page. Review changes in Linnex before they take effect.",
+        "longDescription": "Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply in Sync. Check Wiki, tasks and meetings, compare a store listing with warehouse stock or estimate a pickup route. Choose exactly what the agent can read. Review changes in Linnex before they take effect.",
         "privacyPolicyURL": "https://linnex.io/policy",
         "shortDescription": "Search documents and recall project decisions",
         "supportURL": "https://linnex.io/support",
@@ -39,5 +39,5 @@
   "license": "Elastic-2.0",
   "name": "linnex",
   "repository": "https://github.com/zamb124/linnex-plugins",
-  "version": "1.0.3"
+  "version": "1.0.4"
 }
