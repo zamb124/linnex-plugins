@@ -8,16 +8,22 @@ Ask your agent to find a contract clause, compare it with a decision in project 
 
 - [Assistant inspect](skills/linnex-assistant-inspect/SKILL.md) — Проверить версию ассистента Flows. Use to identify a visible company assistant and inspect its revision before a trial.
 - [Catalog evidence](skills/linnex-catalog-evidence/SKILL.md) — Найти цитату в каталоге документов. Use to check indexing and cite a passage from a specific file version in a Documents catalog.
+- [Channel brief](skills/linnex-channel-brief/SKILL.md) — Подвести итоги обсуждений в канале. Summarize decisions and open questions across Sync messages and threads in a single channel.
 - [Contract evidence](skills/linnex-contract-evidence/SKILL.md) — Найти пункт договора с цитатой. Use to answer from a permitted document collection with Linnex RAG and optionally compare the evidence to project memory.
 - [Decision reply](skills/linnex-decision-reply/SKILL.md) — Подготовить ответ по решению в Wiki и обсуждению Sync. Use to verify a team decision against the source before drafting a reply.
+- [Document memory](skills/linnex-document-memory/SKILL.md) — Сверить файл с памятью проекта. Compare an indexed file with a decision in one permitted memory bank.
+- [Inbox triage](skills/linnex-inbox-triage/SKILL.md) — Разобрать входящие без отметки о прочтении. Triage messages in one chosen mailbox without changing read status.
 - [Knowledge check](skills/linnex-knowledge-check/SKILL.md) — Проверить объект по памяти проекта. Use to disambiguate a named entity and verify what project memory records about it.
+- [Mail commitments](skills/linnex-mail-commitments/SKILL.md) — Сверить обещания из писем с задачами. Compare commitments in one mail thread to the user's open Worktracker assignments.
 - [Meeting brief](skills/linnex-meeting-brief/SKILL.md) — Сверить время из переписки с календарём Sync. Use to compare meeting times suggested in a specific mail thread with visible scheduled Sync meetings.
 - [Memory sources](skills/linnex-memory-sources/SKILL.md) — Найти решение в опубликованной памяти. Use to locate a decision in a permitted, versioned memory publication.
 - [Pickup route](skills/linnex-pickup-route/SKILL.md) — Проверить самовывоз и оценить дорогу. Use to check pickup settings and estimate a route between confirmed addresses.
+- [Policy review](skills/linnex-policy-review/SKILL.md) — Проверить регламент по договору. Compare a permitted Wiki policy with versioned contract evidence from RAG.
 - [Project handoff](skills/linnex-project-handoff/SKILL.md) — Восстановить решения проекта в новом чате. Use when handing off a project or recalling the latest agreement from a Linnex Memory bank.
 - [Store availability](skills/linnex-store-availability/SKILL.md) — Сверить предложение витрины с остатком. Use to check a store listing against available warehouse inventory for the same product.
 - [Task brief](skills/linnex-task-brief/SKILL.md) — Сопоставить свои задачи и встречи. Use to plan assigned tasks around scheduled Sync meetings within a given time window.
 - [Task context](skills/linnex-task-context/SKILL.md) — Сверить задачу с решениями в памяти проекта. Use to compare an assigned task with decisions recorded in one authorized project memory bank.
+- [Warehouse lookup](skills/linnex-warehouse-lookup/SKILL.md) — Проверить остаток товара по складам. Compare on-hand and reserved stock for a known product at permitted warehouses.
 - [Wiki reference](skills/linnex-wiki-reference/SKILL.md) — Найти первоисточник в Wiki. Use to locate and quote a company Wiki page with a reference.
 
 [Connection guide](https://linnex.io/documentation/en/mcp/) · [Подключение и примеры](https://linnex.io/documentation/mcp/)
