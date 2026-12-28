@@ -1,34 +1,15 @@
-# [Linnex](https://linnex.io) MCP · Memory, RAG, Wiki, Sync & Flows
+# [Linnex](https://linnex.io) MCP · RAG, память проекта и работа с командой
+
+**[Подключить агента](https://linnex.io/documentation/mcp/)** · [English guide](https://linnex.io/documentation/en/mcp/) · [Шаблоны заданий](https://linnex.io/documentation/mcp-prompts/) · [Схемы JSON](https://linnex.io/documentation/mcp-tools.json)
+
+> Найди в договоре срок отгрузки. Сравни его с решением в памяти проекта. Покажи цитату и дату записи.
+
+Для одного договора достаточно доступа к коллекции RAG. Для сравнения выберите ещё и банк памяти.
+[Попробовать на примере](https://linnex.io/documentation/mcp-prompts/#contract_compare) · [Инструкция по памяти](https://linnex.io/documentation/memory/mcp/)
 
 Ask your agent to find a contract clause, compare it with a decision in project memory and draft a reply in Sync. Check Wiki, tasks and meetings, compare a store listing with warehouse stock or estimate a pickup route. Choose exactly what the agent can read. Review changes in Linnex before they take effect.
 
-> Read this Wiki page and the Sync thread. Draft a reply with a link to the decision.
-
-## Agent skills
-
-- [Assistant inspect](skills/linnex-assistant-inspect/SKILL.md) — Проверить версию ассистента Flows. Use to identify a visible company assistant and inspect its revision before a trial.
-- [Catalog evidence](skills/linnex-catalog-evidence/SKILL.md) — Найти цитату в каталоге документов. Use to check indexing and cite a passage from a specific file version in a Documents catalog.
-- [Channel brief](skills/linnex-channel-brief/SKILL.md) — Подвести итоги обсуждений в канале. Summarize decisions and open questions across Sync messages and threads in a single channel.
-- [Contract evidence](skills/linnex-contract-evidence/SKILL.md) — Найти пункт договора с цитатой. Use to answer from a permitted document collection with Linnex RAG and optionally compare the evidence to project memory.
-- [Decision reply](skills/linnex-decision-reply/SKILL.md) — Подготовить ответ по решению в Wiki и обсуждению Sync. Use to verify a team decision against the source before drafting a reply.
-- [Document memory](skills/linnex-document-memory/SKILL.md) — Сверить файл с памятью проекта. Compare an indexed file with a decision in one permitted memory bank.
-- [Inbox triage](skills/linnex-inbox-triage/SKILL.md) — Разобрать входящие без отметки о прочтении. Triage messages in one chosen mailbox without changing read status.
-- [Knowledge check](skills/linnex-knowledge-check/SKILL.md) — Проверить объект по памяти проекта. Use to disambiguate a named entity and verify what project memory records about it.
-- [Mail commitments](skills/linnex-mail-commitments/SKILL.md) — Сверить обещания из писем с задачами. Compare commitments in one mail thread to the user's open Worktracker assignments.
-- [Meeting brief](skills/linnex-meeting-brief/SKILL.md) — Сверить время из переписки с календарём Sync. Use to compare meeting times suggested in a specific mail thread with visible scheduled Sync meetings.
-- [Memory sources](skills/linnex-memory-sources/SKILL.md) — Найти решение в опубликованной памяти. Use to locate a decision in a permitted, versioned memory publication.
-- [Pickup route](skills/linnex-pickup-route/SKILL.md) — Проверить самовывоз и оценить дорогу. Use to check pickup settings and estimate a route between confirmed addresses.
-- [Policy review](skills/linnex-policy-review/SKILL.md) — Проверить регламент по договору. Compare a permitted Wiki policy with versioned contract evidence from RAG.
-- [Project handoff](skills/linnex-project-handoff/SKILL.md) — Восстановить решения проекта в новом чате. Use when handing off a project or recalling the latest agreement from a Linnex Memory bank.
-- [Store availability](skills/linnex-store-availability/SKILL.md) — Сверить предложение витрины с остатком. Use to check a store listing against available warehouse inventory for the same product.
-- [Task brief](skills/linnex-task-brief/SKILL.md) — Сопоставить свои задачи и встречи. Use to plan assigned tasks around scheduled Sync meetings within a given time window.
-- [Task context](skills/linnex-task-context/SKILL.md) — Сверить задачу с решениями в памяти проекта. Use to compare an assigned task with decisions recorded in one authorized project memory bank.
-- [Warehouse lookup](skills/linnex-warehouse-lookup/SKILL.md) — Проверить остаток товара по складам. Compare on-hand and reserved stock for a known product at permitted warehouses.
-- [Wiki reference](skills/linnex-wiki-reference/SKILL.md) — Найти первоисточник в Wiki. Use to locate and quote a company Wiki page with a reference.
-
-[Connection guide](https://linnex.io/documentation/en/mcp/) · [Подключение и примеры](https://linnex.io/documentation/mcp/)
-
-## Connect your agent
+## Подключение · Connect your agent
 
 Install Linnex once, either from your agent’s plugin catalog or from
 [Your agents](https://linnex.io/frontend/api/mcp-oauth/connections) in your Linnex workspace.
@@ -64,5 +45,61 @@ You can [revoke access](https://linnex.io/frontend/api/mcp-oauth/connections) wh
 | Claude Code | `claude plugin marketplace add zamb124/linnex-plugins && claude plugin install linnex@linnex-plugins` |
 | GitHub Copilot CLI | `copilot plugin marketplace add zamb124/linnex-plugins && copilot plugin install linnex@linnex-plugins` |
 | Gemini CLI | `gemini extensions install https://github.com/zamb124/linnex-plugins` |
+
+## Выбрать навык · Agent skills
+
+В плагине уже есть все навыки. Если нужен только один, сначала подключите MCP и проверьте доступ.
+Из директории проекта можно посмотреть список и установить выбранный навык для своего клиента.
+
+```sh
+npx skills add zamb124/linnex-plugins --list
+npx skills add zamb124/linnex-plugins --skill linnex-contract-compare
+```
+
+### Поиск и чтение
+
+Выберите задачу по названию или откройте пример. Те же задания доступны через `prompts/list`.
+Если клиент не показывает шаблоны, скопируйте вопрос из примера в чат.
+
+| Навык | When to use | Задание |
+| --- | --- | --- |
+| [Проверить версию ассистента Flows](skills/linnex-assistant-inspect/SKILL.md) | Use to identify a visible company assistant and inspect its revision before a trial. | [Пример](https://linnex.io/documentation/mcp-prompts/#assistant_inspect) |
+| [Найти цитату в каталоге документов](skills/linnex-catalog-evidence/SKILL.md) | Use to check indexing and cite a passage from a specific file version in a Documents catalog. | [Пример](https://linnex.io/documentation/mcp-prompts/#catalog_evidence) |
+| [Подвести итоги обсуждений в канале](skills/linnex-channel-brief/SKILL.md) | Summarize decisions and open questions across Sync messages and threads in a single channel. | [Пример](https://linnex.io/documentation/mcp-prompts/#channel_brief) |
+| [Сравнить договор с памятью проекта](skills/linnex-contract-compare/SKILL.md) | Compare a clause retrieved with Linnex RAG to a dated decision in project memory and cite both sources. | [Пример](https://linnex.io/documentation/mcp-prompts/#contract_compare) |
+| [Найти пункт договора с цитатой](skills/linnex-contract-evidence/SKILL.md) | Use to answer from a permitted document collection with Linnex RAG. | [Пример](https://linnex.io/documentation/mcp-prompts/#contract_evidence) |
+| [Подготовить ответ по решению в Wiki и обсуждению Sync](skills/linnex-decision-reply/SKILL.md) | Use to verify a team decision against the source before drafting a reply. | [Пример](https://linnex.io/documentation/mcp-prompts/#decision_reply) |
+| [Сверить файл с памятью проекта](skills/linnex-document-memory/SKILL.md) | Compare an indexed file with a decision in one permitted memory bank. | [Пример](https://linnex.io/documentation/mcp-prompts/#document_memory) |
+| [Разобрать входящие без отметки о прочтении](skills/linnex-inbox-triage/SKILL.md) | Triage messages in one chosen mailbox without changing read status. | [Пример](https://linnex.io/documentation/mcp-prompts/#inbox_triage) |
+| [Проверить объект по памяти проекта](skills/linnex-knowledge-check/SKILL.md) | Use to disambiguate a named entity and verify what project memory records about it. | [Пример](https://linnex.io/documentation/mcp-prompts/#knowledge_check) |
+| [Сверить обещания из писем с задачами](skills/linnex-mail-commitments/SKILL.md) | Compare commitments in one mail thread to the user's open Worktracker assignments. | [Пример](https://linnex.io/documentation/mcp-prompts/#mail_commitments) |
+| [Сверить время из переписки с календарём Sync](skills/linnex-meeting-brief/SKILL.md) | Use to compare meeting times suggested in a specific mail thread with visible scheduled Sync meetings. | [Пример](https://linnex.io/documentation/mcp-prompts/#meeting_brief) |
+| [Найти решение в опубликованной памяти](skills/linnex-memory-sources/SKILL.md) | Use to locate a decision in a permitted, versioned memory publication. | [Пример](https://linnex.io/documentation/mcp-prompts/#memory_sources) |
+| [Проверить самовывоз и оценить дорогу](skills/linnex-pickup-route/SKILL.md) | Use to check pickup settings and estimate a route between confirmed addresses. | [Пример](https://linnex.io/documentation/mcp-prompts/#pickup_route) |
+| [Проверить регламент по договору](skills/linnex-policy-review/SKILL.md) | Compare a permitted Wiki policy with versioned contract evidence from RAG. | [Пример](https://linnex.io/documentation/mcp-prompts/#policy_review) |
+| [Восстановить решения проекта в новом чате](skills/linnex-project-handoff/SKILL.md) | Use when handing off a project or recalling the latest agreement from a Linnex Memory bank. | [Пример](https://linnex.io/documentation/mcp-prompts/#project_handoff) |
+| [Сверить предложение витрины с остатком](skills/linnex-store-availability/SKILL.md) | Use to check a store listing against available warehouse inventory for the same product. | [Пример](https://linnex.io/documentation/mcp-prompts/#store_availability) |
+| [Сопоставить свои задачи и встречи](skills/linnex-task-brief/SKILL.md) | Use to plan assigned tasks around scheduled Sync meetings within a given time window. | [Пример](https://linnex.io/documentation/mcp-prompts/#task_brief) |
+| [Сверить задачу с решениями в памяти проекта](skills/linnex-task-context/SKILL.md) | Use to compare an assigned task with decisions recorded in one authorized project memory bank. | [Пример](https://linnex.io/documentation/mcp-prompts/#task_context) |
+| [Проверить остаток товара по складам](skills/linnex-warehouse-lookup/SKILL.md) | Compare on-hand and reserved stock for a known product at permitted warehouses. | [Пример](https://linnex.io/documentation/mcp-prompts/#warehouse_lookup) |
+| [Найти первоисточник в Wiki](skills/linnex-wiki-reference/SKILL.md) | Use to locate and quote a company Wiki page with a reference. | [Пример](https://linnex.io/documentation/mcp-prompts/#wiki_reference) |
+
+### Действия с подтверждением
+
+Для каждого действия выдайте отдельное разрешение при подключении. Проверьте адресата, источник
+и текст в Linnex. Навык не может принять решение за пользователя. Результат доступен через `action_status`.
+
+| Навык | When to use | Инструмент после входа |
+| --- | --- | --- |
+| [Предложить создание ассистента Flows](skills/linnex-propose-flows-create-assistant/SKILL.md) | Draft a named template assistant with complete role instructions for human approval. | `flows_create_assistant` |
+| [Предложить новую инструкцию ассистента Flows](skills/linnex-propose-flows-revise-assistant/SKILL.md) | Revise the full instructions for a specific template assistant version without changing access. | `flows_revise_assistant` |
+| [Проверить ассистента компании на одном примере](skills/linnex-propose-flows-run-assistant/SKILL.md) | Request one approved trial of a pinned company assistant or an authorized Flows template and verify completion. | `flows_run_assistant` |
+| [Перенести проверенную цитату из файла в память](skills/linnex-propose-networkle-memory-import/SKILL.md) | Propose importing one verified Documents passage with a version and exact offsets into an approved Linnex Memory bank. | `networkle_memory_import` |
+| [Предложить запись решения в память проекта](skills/linnex-propose-networkle-memory-retain/SKILL.md) | Use after an explicit request to remember a decision in one Linnex Memory bank, subject to approval. | `networkle_memory_retain` |
+| [Предложить отправку ответа в ветку Sync](skills/linnex-propose-sync-send-message/SKILL.md) | Prepare one approved plain-text reply to an existing Sync thread, after an explicit request to send. | `sync_send_message` |
+| [Предложить новую страницу Wiki для компании](skills/linnex-propose-wiki-create-page/SKILL.md) | Propose one top-level page of shared guidance only after checking the intended audience. | `wiki_create_page` |
+| [Предложить правку страницы Wiki без потери версии](skills/linnex-propose-wiki-update-markdown/SKILL.md) | Prepare a version-checked Markdown body replacement for one existing Wiki page, preserving unrelated sections. | `wiki_update_markdown` |
+
+[Как выбрать ассистента компании](https://linnex.io/documentation/mcp/) · [Подключения и отзыв доступа](https://linnex.io/frontend/api/mcp-oauth/connections)
 
 [Linnex](https://linnex.io) · [Support](https://linnex.io/support) · [Privacy](https://linnex.io/policy) · [Terms](https://linnex.io/terms)
